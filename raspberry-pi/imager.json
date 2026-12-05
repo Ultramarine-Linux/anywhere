@@ -1,48 +1,60 @@
 {
   "os_list": [
     {
-      "name": "Ultramarine Plasma Edition",
-      "description": "(Recommended) A community favorite with an Ultramarine twist. Simple defaults and wide-ranging customizations.",
+      "name": "Ultramarine",
+      "description": "(Recommended) The operating system you're looking for. Ultramarine gets the setup out of the way and lets you get back to what you love faster.",
       "icon": "https://raw.githubusercontent.com/Ultramarine-Linux/logos/lapis/pixmaps/rpi-imager.png",
-      "url": "https://images.fyralabs.com/images/ultramarine/44/plasma-base-disk-aarch64.img.zst",
+      "url": "https://images.fyralabs.com/images/ultramarine/45/plasma-base-disk-aarch64.img.zst",
       "extract_size": 16000000000,
       "extract_sha256": "926607550483d23c036738a2e3bd605cfe35db4e5869801cbf04d268b9b9a228",
       "image_download_size": 3659597178,
       "release_date": "2026-07-18",
-      "devices": ["pi4-64bit"]
+      "devices": [
+        "pi4-64bit",
+        "pi5-64bit"
+      ]
     },
     {
-      "name": "Ultramarine Xfce Edition",
-      "description": "A lightweight and elegant experience designed to help you squeeze the most out of your device, or revive an old one.",
-      "icon": "https://raw.githubusercontent.com/Ultramarine-Linux/logos/lapis/pixmaps/rpi-imager.png",
-      "url": "https://images.fyralabs.com/images/ultramarine/44/xfce-base-disk-aarch64.img.zst",
-      "extract_size": 16000000000,
-      "extract_sha256": "728f59b1a25ad7d6a5e3c9a879054d9be53214da206559b51461362dd4b9e149",
-      "image_download_size": 3253209376,
-      "release_date": "2026-07-18",
-      "devices": ["pi4-64bit"]
-    },
-    {
-      "name": "Ultramarine Budgie Edition",
-      "description": "A familiar and stylish experience with a bit of flair.",
-      "icon": "https://raw.githubusercontent.com/Ultramarine-Linux/logos/lapis/pixmaps/rpi-imager.png",
-      "url": "https://images.fyralabs.com/images/ultramarine/44/budgie-base-disk-aarch64.img.zst",
-      "extract_size": 17000000000,
-      "extract_sha256": "01d7e9328787a7a9eeb109e63f81abe17e14963f4d255cb1cbb4892cf7b52d08",
-      "image_download_size": 3219526578,
-      "release_date": "2026-07-18",
-      "devices": ["pi4-64bit"]
-    },
-    {
-      "name": "Ultramarine GNOME Edition",
+      "name": "Ultramarine GNOME",
       "description": "A simple, elegant, and intuitive desktop with a large ecosystem of apps and extensions.",
       "icon": "https://raw.githubusercontent.com/Ultramarine-Linux/logos/lapis/pixmaps/rpi-imager.png",
-      "url": "https://images.fyralabs.com/images/ultramarine/44/gnome-base-disk-aarch64.img.zst",
+      "url": "https://images.fyralabs.com/images/ultramarine/45/gnome-base-disk-aarch64.img.zst",
       "extract_size": 16000000000,
       "extract_sha256": "fbc60b6e5d11922e99ad1a0f6ad0c72202bec44708bf807038949e202c4fc182",
       "image_download_size": 3219526578,
       "release_date": "2026-07-18",
-      "devices": ["pi4-64bit"]
+      "devices": [
+        "pi4-64bit",
+        "pi5-64bit"
+      ]
+    },
+    {
+      "name": "Ultramarine niri",
+      "description": "A unique tiling experience with an infinite, scrollable canvas.",
+      "icon": "https://raw.githubusercontent.com/Ultramarine-Linux/logos/lapis/pixmaps/rpi-imager.png",
+      "url": "https://images.fyralabs.com/images/ultramarine/45/niri-base-disk-aarch64.img.zst",
+      "extract_size": 0,
+      "extract_sha256": "",
+      "image_download_size": 0,
+      "release_date": "",
+      "devices": [
+        "pi4-64bit",
+        "pi5-64bit"
+      ]
+    },
+    {
+      "name": "Ultramarine Xfce",
+      "description": "A lightweight and elegant experience designed to help you squeeze the most out of your device, or revive an old one.",
+      "icon": "https://raw.githubusercontent.com/Ultramarine-Linux/logos/lapis/pixmaps/rpi-imager.png",
+      "url": "https://images.fyralabs.com/images/ultramarine/45/xfce-base-disk-aarch64.img.zst",
+      "extract_size": 16000000000,
+      "extract_sha256": "728f59b1a25ad7d6a5e3c9a879054d9be53214da206559b51461362dd4b9e149",
+      "image_download_size": 3253209376,
+      "release_date": "2026-07-18",
+      "devices": [
+        "pi4-64bit",
+        "pi5-64bit"
+      ]
     }
   ]
 }
