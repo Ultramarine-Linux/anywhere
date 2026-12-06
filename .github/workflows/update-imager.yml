@@ -19,7 +19,7 @@ jobs:
       - uses: actions/checkout@v4
 
       - name: Install zstd and jq
-        run: sudo apt-get update && sudo apt-get install -y zstd jq
+        run: sudo apt update && sudo apt install -y zstd jq
 
       - name: Recompute hashes and sizes
         env:
