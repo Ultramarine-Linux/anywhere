@@ -6,9 +6,9 @@
       "icon": "https://raw.githubusercontent.com/Ultramarine-Linux/logos/lapis/pixmaps/rpi-imager.png",
       "url": "https://images.fyralabs.com/images/ultramarine/45/plasma-base-disk-aarch64.img.zst",
       "extract_size": 16000000000,
-      "extract_sha256": "926607550483d23c036738a2e3bd605cfe35db4e5869801cbf04d268b9b9a228",
-      "image_download_size": 3659597178,
-      "release_date": "2026-07-18",
+      "extract_sha256": "81ab5486146b7a71240876a8eb564e14ef9e744bcdc0fc1e701a6a013e0ba4bc",
+      "image_download_size": 4077011900,
+      "release_date": "2026-12-05",
       "devices": [
         "pi4-64bit",
         "pi5-64bit"
@@ -20,9 +20,9 @@
       "icon": "https://raw.githubusercontent.com/Ultramarine-Linux/logos/lapis/pixmaps/rpi-imager.png",
       "url": "https://images.fyralabs.com/images/ultramarine/45/gnome-base-disk-aarch64.img.zst",
       "extract_size": 16000000000,
-      "extract_sha256": "fbc60b6e5d11922e99ad1a0f6ad0c72202bec44708bf807038949e202c4fc182",
-      "image_download_size": 3219526578,
-      "release_date": "2026-07-18",
+      "extract_sha256": "a94a6c3c40a3f2f0fbe41df0044972360240df449697a4c01f8d295cd42fe7b8",
+      "image_download_size": 3553115914,
+      "release_date": "2026-12-05",
       "devices": [
         "pi4-64bit",
         "pi5-64bit"
@@ -33,10 +33,10 @@
       "description": "A unique tiling experience with an infinite, scrollable canvas.",
       "icon": "https://raw.githubusercontent.com/Ultramarine-Linux/logos/lapis/pixmaps/rpi-imager.png",
       "url": "https://images.fyralabs.com/images/ultramarine/45/niri-base-disk-aarch64.img.zst",
-      "extract_size": 0,
-      "extract_sha256": "",
-      "image_download_size": 0,
-      "release_date": "",
+      "extract_size": 16000000000,
+      "extract_sha256": "73710b702576db5c82bf71cc3e65f5652244c4d0d62e4e3c1e401890cd721dcc",
+      "image_download_size": 3277013089,
+      "release_date": "2026-12-05",
       "devices": [
         "pi4-64bit",
         "pi5-64bit"
@@ -48,9 +48,9 @@
       "icon": "https://raw.githubusercontent.com/Ultramarine-Linux/logos/lapis/pixmaps/rpi-imager.png",
       "url": "https://images.fyralabs.com/images/ultramarine/45/xfce-base-disk-aarch64.img.zst",
       "extract_size": 16000000000,
-      "extract_sha256": "728f59b1a25ad7d6a5e3c9a879054d9be53214da206559b51461362dd4b9e149",
-      "image_download_size": 3253209376,
-      "release_date": "2026-07-18",
+      "extract_sha256": "a4139233ca3df3d36117d0bdcaee6ff5d4be044f5ebbf0dff57e7aceec428a09",
+      "image_download_size": 3339082798,
+      "release_date": "2026-12-05",
       "devices": [
         "pi4-64bit",
         "pi5-64bit"
