@@ -1,0 +1,45 @@
+name: Update Raspberry Pi Imager hashes
+
+on:
+  workflow_dispatch:
+    inputs:
+      version:
+        description: "Ultramarine release to point URLs at"
+        required: false
+        type: string
+
+permissions:
+  contents: write
+  pull-requests: write
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Install zstd and jq
+        run: sudo apt update && sudo apt install -y zstd jq
+
+      - name: Recompute hashes and sizes
+        env:
+          VERSION: ${{ inputs.version }}
+        run: |
+          if [ -n "$VERSION" ]; then
+            .github/scripts/update-imager.sh -v "$VERSION"
+          else
+            .github/scripts/update-imager.sh
+          fi
+
+      - name: Open pull request
+        uses: peter-evans/create-pull-request@v7
+        with:
+          branch: update-imager-hashes
+          commit-message: "raspberry-pi: update imager hashes${{ inputs.version && format(' for {0}', inputs.version) || '' }}"
+          title: "raspberry-pi: update imager hashes${{ inputs.version && format(' for {0}', inputs.version) || '' }}"
+          body: |
+            Automated refresh of `extract_sha256`, `extract_size`, `image_download_size` and `release_date` in `raspberry-pi/imager.json`.
+
+            Triggered by @${{ github.actor }} via workflow_dispatch.
+          add-paths: raspberry-pi/imager.json
+          delete-branch: true
